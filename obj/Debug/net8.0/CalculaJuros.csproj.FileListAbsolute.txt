@@ -1,0 +1,14 @@
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\bin\Debug\net8.0\CalculaJuros.exe
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\bin\Debug\net8.0\CalculaJuros.deps.json
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\bin\Debug\net8.0\CalculaJuros.runtimeconfig.json
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\bin\Debug\net8.0\CalculaJuros.dll
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\bin\Debug\net8.0\CalculaJuros.pdb
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\obj\Debug\net8.0\CalculaJuros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\obj\Debug\net8.0\CalculaJuros.AssemblyInfoInputs.cache
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\obj\Debug\net8.0\CalculaJuros.AssemblyInfo.cs
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\obj\Debug\net8.0\CalculaJuros.csproj.CoreCompileInputs.cache
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\obj\Debug\net8.0\CalculaJuros.dll
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\obj\Debug\net8.0\refint\CalculaJuros.dll
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\obj\Debug\net8.0\CalculaJuros.pdb
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\obj\Debug\net8.0\CalculaJuros.genruntimeconfig.cache
+C:\Users\Ivo Ramos\source\repos\CalculaJuros\CalculaJuros\obj\Debug\net8.0\ref\CalculaJuros.dll
